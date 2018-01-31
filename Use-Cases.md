@@ -39,7 +39,8 @@
 |7  |A new waveform and frequency is displayed on the patient's monitor|
 
 
-|Use Case   |AdjustingHeartRate|
+|Use Case       |AdjustingHeartRate|
+|--------------------|----------------------------------|
 |Description:   |Adjusting the heart-rate displayed on the monitor from the control|
 |Participating Actors   |Instructor|
 |Preconditions  |Heart rate is at a current state and rate|
