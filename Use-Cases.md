@@ -38,3 +38,12 @@
 |6  |A message confirming the success of the change on the patient monitor is displayed|
 |7  |A new waveform and frequency is displayed on the patient's monitor|
 
+
+|UC#1                |AdjustingHeartRate|
+|Description:        |Adjusting the heart-rate displayed on the monitor from the control|
+|Participating Actors|Instructor|
+|Preconditions       |Heart rate is at a current state and rate|
+|Execution Path      |insert path here|
+|Exception Path      |Exception #1|
+|Test Description    |???|
+|Test Source         |link to test when it's developed|
