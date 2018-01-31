@@ -4,20 +4,13 @@
 |Participating Actors|Instructor|
 |Goal                |To adjust the temperature displayed on the participants monitor|
 |Trigger             |Taps on temperature control|
+|Execution Path| <ol><li>App shows the current temperature</li><li>Instructor taps on the temperature control</li><li>There is a numberpad pop-up that appears</li><li>Instructor enters the desired temperature value and submits</li><li>Temperature on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient monitor is displayed</li><li>The new temperature is showing on the patient's monitor</li></ul>|
 |Preconditions       |Temperature is displaying a current number|
 |Postconditions      |Temperature is displaying the new desired number.|
 |Exceptions          |Invalid number, Out of range|
 
-|   |Basic Flow:|
-|---|--------------------------------|
-|1  |App shows the current temperature|
-|2  |Instructor taps on the temperature control|
-|3  |There is a numberpad pop-up that appears|
-|4  |Instructor enters the desired temperature value and submits|
-|5  |Temperature on instructor device updates to show new value|
-|6  |A message confirming the success of the change on the patient monitor is displayed|
-|7  |The new temperature is showing on the patient's monitor|
 
+<br>
 
 |Use Case Name       |AdjustingHeartRate|
 |--------------------|----------------------------------|
@@ -28,15 +21,8 @@
 |Postconditions      |Heart rate is at a potentially new state and rate|
 |Exceptions          |Invalid number, Number out of range|
 
-|   |Basic Flow:|
-|---|--------------------------------|
-|1  |App shows the current heart rate and state|
-|2  |Instructor taps on the heart rate control|
-|3  |Instrcutor selects from a set of waveforms reflecting different states of the heart|
-|4  |Instructor enters the desired beats per minute|
-|5  |Heart rate on instructor device updates to show new value|
-|6  |A message confirming the success of the change on the patient monitor is displayed|
-|7  |A new waveform and frequency is displayed on the patient's monitor|
+
+<br>
 
 
 |Use Case       |AdjustingHeartRate|
@@ -44,7 +30,7 @@
 |Description:   |Adjusting the heart-rate displayed on the monitor from the control|
 |Participating Actors   |Instructor|
 |Preconditions  |Heart rate is at a current state and rate|
-|Execution Path |insert path here|
+|Execution Path |<ol><li>App shows the current heart rate and state</li><li>Instructor taps on the heart rate control</li><li>Instrcutor selects from a set of waveforms reflecting different states of the heart</li><li>Instructor enters the desired beats per minute</li><li>Heart rate on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient monitor is displayed</li><li>A new waveform and frequency is displayed on the patient's monitor</li></ol>|
 |Exception Path |Exception #1|
 |Test Description   |???|
 |Test Source    |link to test when it's developed|
