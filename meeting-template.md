@@ -5,7 +5,7 @@ outcome
 # Meeting Minutes
 ## Meeting 1
 **Date**: January 15, 2018
-**Participants**: Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma
+<br>**Participants**: Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma
 <br>**Agenda**:
 * Should the project be open source?
 * What platform are you most keen to deploy on?
