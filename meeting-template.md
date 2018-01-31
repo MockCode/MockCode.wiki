@@ -4,13 +4,13 @@ agenda
 outcome
 # Meeting Minutes
 ## Meeting 1
-Date: January 15, 2018
-Participants: Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma
-Agenda:
+**Date**: January 15, 2018
+**Participants**: Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma
+<br>**Agenda**:
 * Should the project be open source?
 * What platform are you most keen to deploy on?
 * How important is the requirement that the application work without WiFi? Is device to device bluetooth connection important (figuring out multicast bluetooth could be tricky)?
-Outcome:
+<br>**Outcome**:
 * Eleni said assume network available for MVP (minimum valuable product)
 * Bluetooth as a delighter feature
 * Ask for devices ASAP
