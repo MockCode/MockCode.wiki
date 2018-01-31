@@ -8,8 +8,8 @@ respiratory rate, and temperature via the control application.
 
 2. As an instructor I want to be able to control the specific heart rhythm (i.e. Tachycardia, Atrial fibrillation etc.)
 
-3. As an instructor I want to be able to change the face displayed on the
-face monitor via the control application.
+3. As an instructor I want to be able to change the face displayed on the 
+patient-face screen based on LOC (level of consciousness), colour (e.g., normal or mottled/dead), and breathing (e.g., normal or hypoventilation/gasps).
 
 4. As an instructor I want to be able to connect three tablets or two tablets
 and one phone together to form the full simulation.
