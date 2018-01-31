@@ -1,0 +1,4 @@
+date
+participants
+agenda
+outcome
