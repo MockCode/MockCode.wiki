@@ -11,7 +11,7 @@ outcome
 * What platform are you most keen to deploy on?
 * How important is the requirement that the application work without WiFi? Is device to device bluetooth connection important (figuring out multicast bluetooth could be tricky)?
 
-<br>**Outcome**:
+**Outcome**:
 * Eleni said assume network available for MVP (minimum valuable product)
 * Bluetooth as a delighter feature
 * Ask for devices ASAP
