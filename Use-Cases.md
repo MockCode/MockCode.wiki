@@ -46,3 +46,17 @@
 |Exception Path |Exception #1|
 |Test Description   |???|
 |Test Source    |link to test when it's developed|
+
+<br>
+
+|Use Case #3      |Toggling breathing status|
+|--------------------|----------------------------------|
+|Description:   |Switching between patient breathing and non-breathing|
+|Participating Actors   |Instructor|
+|Preconditions  |Breathing is either toggled on or off|
+|Execution Path |<ol><li>Instructor presses on the breathing status button</li><li>The breathing status has switched</li><li>A message confirming the breathing status has changed on the patient's monitor is displayed</li><li>The breathing status has switched on the patient's monitor</li></ol>|
+|Exception Path |Exception #1|
+|Test Description   |???|
+|Test Source    |link to test when it's developed|
+
+<br>
