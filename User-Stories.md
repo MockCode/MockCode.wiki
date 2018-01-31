@@ -6,12 +6,14 @@
 rate, O<sub>2</sub> saturation, CO<sub>2</sub> saturation, blood pressure,
 respiratory rate, and temperature via the control application.
 
-2. As an instructor I want to be able to control the specific heart rhythm (i.e. Tachycardia, Atrial fibrillation etc.)
+1. As an instructor I can enable/disable by button (or slider) for "Compressions in-progress", and "Compressions paused".
 
-3. As an instructor I want to be able to change the face displayed on the 
+1. As an instructor I want to be able to control the specific heart rhythm (i.e. Tachycardia, Atrial fibrillation etc.)
+
+1. As an instructor I want to be able to change the face displayed on the 
 patient-face screen based on LOC (level of consciousness), colour (e.g., normal or mottled/dead), and breathing (e.g., normal or hypoventilation/gasps).
 
-4. As an instructor I want to be able to connect three tablets or two tablets
+1. As an instructor I want to be able to connect three tablets or two tablets
 and one phone together to form the full simulation.
 
 ## Monitor Interface
