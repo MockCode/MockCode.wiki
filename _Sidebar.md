@@ -7,7 +7,7 @@
     * [High Level Design and UML](https://github.com/MockCode/MockCode/wiki/High-Level-Design)
     * [Release Plan](https://github.com/MockCode/MockCode/wiki/Release-Planning)
     * [Glossary](https://github.com/MockCode/MockCode/wiki/Glossary)
-    * References 
+    * [References](https://github.com/MockCode/MockCode/wiki/References)
     * [Meeting Minutes](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes)
         * [January 19, 2018](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-January-19,-2019)
 * Grades
