@@ -1,4 +1,4 @@
-[Login/Main Menu Interface](#login)<br>
+[Login Interface](#login-interface)<br>
 [Command Interface](#command-interface)<br>
 [Monitor Interface](#monitor-interface)<br>
 [Patient Face Interface](#patient-face-interface)<br>
@@ -11,7 +11,7 @@
 
 <br>
 
-## Login/Main Menu Interface
+## Login Interface
 
 ## Command Interface
 
