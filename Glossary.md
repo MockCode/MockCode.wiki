@@ -7,7 +7,13 @@ patient's vitals.
 The fake torso that a participant iteracts directly with. An instructor observes
 this interaction and may affect the simulation through the control application.
 
-#### Patient Face Interface
+#### Monitor Interface
+One of three functionalities of the entire application. In this view a
+participant is presented with the simulated patient's vitals. There is no direct
+controls in this view; all updates are recieved remotely from the control
+application.
+
+#### Patient Interface
 One of three functionalities of the entire application. In this view a
 participant is presented with the simulated patient's face. There is no direct
 controls in this view; all updates are recieved remotely from the control
@@ -24,9 +30,3 @@ simulation through the face monitor and vitals monitor.
 #### Simulation
 The application's internal modelling of a patients vitals and condition,
 observable through the face monitor and vitals monitor.
-
-#### Vital Monitor Interface
-One of three functionalities of the entire application. In this view a
-participant is presented with the simulated patient's vitals. There is no direct
-controls in this view; all updates are recieved remotely from the control
-application.
