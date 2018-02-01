@@ -34,3 +34,6 @@ simulation through the face monitor and vitals monitor.
 #### Simulation
 The application's internal modelling of a patients vitals and condition,
 observable through the face monitor and vitals monitor.
+
+## Medical Terms
+### Tachycardia
