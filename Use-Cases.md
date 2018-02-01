@@ -12,15 +12,15 @@
 ## Login Interface 
 Use Case 1:
 
-US 01.01.01 As a user, I am able to view nearby devices connected to the WiFi or broadcasting on BlueTooth.
+US 01.01.01 As a participant/instructor, I am able to view nearby devices connected to the WiFi or broadcasting on BlueTooth.
 
-|Use Case Name   |View Nearby Devices|
+|Use Case Name   |View Nearby Devices and Connect|
 |--------------------|----------------------------------|
-|Description:   ||
+|Description:   |Participants/Instructors can view other nearby devices connected to the same network or broadcasting on BlueTooth, and can connect with these other devices.|
 |Participating Actors   |Instructor|
-|Preconditions  ||
-|Execution Path ||
-|Exception Path ||
+|Preconditions  |Application has been started on one or more devices|
+|Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
+|Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
 
@@ -35,20 +35,6 @@ US 01.02.01 As a user, I am able to select which device interface I want to use 
 |Preconditions  | The application has been started.|
 |Execution Path |<ol><li>Instructor will press the button of the role this device will be enacting</li><li>The device will display the corresponding screen</li><li>A message will display that the current role is successfully connected</li></ol>|
 |Exception Path |Exception #1, #3|
-|Test Description   |TODO|
-|Test Source    |TODO|
-
-Use Case 3:
-
-
-
-|Use Case Name |Connecting Devices|
-|--------------------|----------------------------------|
-|Description:   |Instructor |
-|Participating Actors   |Instructor|
-|Preconditions  |Application has been started on one or more devices|
-|Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
-|Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
 
