@@ -11,8 +11,7 @@
 ## Command Interface
 
 **US 02.01.01** As an instructor I want to be able to change simulation parameters: heart
-rate, O<sub>2</sub> saturation, CO<sub>2</sub> saturation, blood pressure,
-respiratory rate, and temperature via the control application.
+rate, O<sub>2</sub> saturation, CO<sub>2</sub> saturation, and blood pressure.
 
 **US 02.02.01** As an instructor I can enable/disable a setting showing either "Compressions in-progress", or "Compressions paused" in the interface.
 
