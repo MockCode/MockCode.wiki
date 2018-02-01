@@ -175,7 +175,7 @@ US 03.01.01 As a participant I can observe O2 saturation, CO2 saturation, blood 
 |Exception Path ||
 |Test Description   |TODO|
 |Test Source    |TODO|
-|**Priority** | Medium (should do)|
+|**Priority** | MVP (must do)|
 
 ## Patient Face Interface
 Use Case 12:
@@ -192,4 +192,4 @@ US 04.01.01 As a participant I can observe the simulated facial expression on th
 |Exception Path ||
 |Test Description   |TODO|
 |Test Source    |TODO|
-|**Priority** | Medium (should do)|
+|**Priority** | MVP (must do)|
