@@ -43,8 +43,8 @@ An abnormal heart rhythm characterized by rapid and irregular beating of the atr
 #### Normal Sinus Rhythm
 The default heart rhythm.
 
-#### Ventricular Tachycardia
-Regular and fast heart rate that arises from improper electrical activity in the ventricles of the heart.
-
 #### Ventricular Fibrillation
 When the heart quivers instead of pumping due to disorganized electrical activity in the ventricles. It is a type of cardiac arrhythmia.
+
+#### Ventricular Tachycardia
+Regular and fast heart rate that arises from improper electrical activity in the ventricles of the heart.
