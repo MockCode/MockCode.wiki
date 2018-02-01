@@ -12,7 +12,3 @@ This will be separate from the ui an will run at all times connecting devices. C
 
 There is no concept of master-slave and all messages can be sent and received by all devices. Message filters are used in network controller to handle only the messages required by the current user interface (monitor interface, patient interface ...)
 
-
-# Story Board
-
-View the [interactive](https://pr.to/8CT7VS/) story board for our app. 
