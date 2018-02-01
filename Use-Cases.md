@@ -70,6 +70,7 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
+|**Priority** | MVP (Must do)|
 
 Use Case 5:
 
@@ -84,6 +85,7 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
+|**Priority** | MVP (Must do)|
 
 Use Case 6:
 
@@ -96,6 +98,7 @@ Use Case 6:
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
+|**Priority** | Low (could do) |
 
 Use case 7:
 
@@ -110,6 +113,7 @@ US 02.03.01 As an instructor I want to be able to control the specific heart rhy
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
+|**Priority** | Medium (should do) |
 
 Use Case 8:
 
@@ -125,6 +129,7 @@ patient-face screen based on LOC (level of consciousness), colour (e.g., normal 
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
+|**Priority** | MVP (Must do)|
 
 Use Case 9:
 
@@ -139,6 +144,7 @@ US 02.02.01 As an instructor I can enable/disable a setting showing either "Comp
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
+|**Priority** | Medium (should do)|
 
 ## Monitor Interface
 
