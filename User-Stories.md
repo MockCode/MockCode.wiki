@@ -21,9 +21,6 @@ respiratory rate, and temperature via the control application.
 **US 02.04.01** As a participant I want to be able to change the face displayed on the 
 patient-face screen based on LOC (level of consciousness), colour (e.g., normal or mottled/dead), and breathing (e.g., normal or hypoventilation/gasps).
 
-**US 02.05.01** As a participant I want to be able to connect three tablets or two tablets
-and one phone together to form the full simulation.
-
 ## Monitor Interface
 
 **US 03.01.01** As a participant I can observe O<sub>2</sub> saturation, CO<sub>2</sub>
@@ -34,3 +31,8 @@ vitals monitor.
 
 **US 04.01.01** As a participant I can observe the simulated facial expression on the face
 monitor.
+
+## Simulation Specific
+
+**US 05.01.01** As a participant I want to be able to connect three tablets or two tablets
+and one phone together to form the full simulation.
