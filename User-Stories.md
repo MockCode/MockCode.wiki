@@ -2,11 +2,11 @@
 
 ## Login/Main Menu Interface
 
-1. As a participant, I am able to view nearby devices connected to WiFi or BlueTooth.
+US 01.01.01 As a participant, I am able to view nearby devices connected to WiFi or BlueTooth.
 
-1. As a participant, I am able to select which device interface I want to use from the login menu.
+US 01.02.01 As a participant, I am able to select which device interface I want to use from the login mUenu.
 
-1. As a participant, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices I am connected to are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
+US 01.02.01 As a participant, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices I am connected to are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
 
 ## Command Interface
 
