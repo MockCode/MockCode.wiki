@@ -1,4 +1,4 @@
-[Login/Main Menu Interface](#login/main-menu-interface)<br>
+[Login/Main Menu Interface](#login-main-menu-interface)<br>
 
 |Exception Number |Description |
 |----------------|-------------|
