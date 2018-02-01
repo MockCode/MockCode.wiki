@@ -32,7 +32,7 @@ vitals monitor (shows both numerical and/or graphical rhythm visual).
 ## Patient Interface
 
 **US 04.01.01** As a participant I can observe the simulated facial expression on the face
-monitor.
+monitor (LOC, colour, and breathing).
 
 ## Simulation Specific
 
