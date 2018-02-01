@@ -35,6 +35,7 @@ simulation through the face monitor and vitals monitor.
 The application's internal modelling of a patients vitals and condition,
 observable through the face monitor and vitals monitor.
 
+---
 ### Medical Terms
 #### Normal Sinus Rhythm
 The default heart rhythm.
