@@ -1,7 +1,7 @@
 [Login/Main Menu Interface](#login-main-menu-interface)<br>
 [Command Interface](#command-interface)<br>
 [Monitor Interface](#monitor-interface)<br>
-[Patient Face Interface](#patient-face-interface)
+[Patient Face Interface](#patient-face-interface)<br>
 
 |Exception Number |Description |
 |----------------|-------------|
