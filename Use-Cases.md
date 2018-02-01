@@ -9,8 +9,6 @@
 |2  |The number entered was out of the possible range|
 |3  |Device type has already been selected on another connected device|
 
-<br>
-
 ## Login Interface
 
 ## Command Interface
