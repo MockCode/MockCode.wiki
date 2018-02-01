@@ -9,7 +9,7 @@
 |2  |The number entered was out of the possible range|
 |3  |Device type has already been selected on another connected device|
 
-## Login Interface
+## Login Interface 
 
 US 01.01.01 As a user, I am able to view nearby devices connected to the WiFi or broadcasting on BlueTooth.
 
