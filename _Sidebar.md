@@ -3,7 +3,7 @@
 * [Sprint 1]()
     * [User Stories](https://github.com/MockCode/MockCode/wiki/User-Stories)
     * [Use Case Description](https://github.com/MockCode/MockCode/wiki/Use-Cases)
-    * [Story Board and Mockup](https://github.com/MockCode/MockCode/wiki/UI)
+    * [Story Board and Mockup](https://github.com/MockCode/MockCode/wiki/Story-Board-and-UI-Mockup)
     * [High Level Design and UML](https://github.com/MockCode/MockCode/wiki/High-Level-Design)
     * [Release Plan](https://github.com/MockCode/MockCode/wiki/Release-Planning)
     * [Glossary](https://github.com/MockCode/MockCode/wiki/Glossary)
