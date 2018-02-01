@@ -1,7 +1,3 @@
-date
-participants
-agenda
-outcome
 # Meeting Minutes
 ## Meeting 1
 **Date**: January 15, 2018
