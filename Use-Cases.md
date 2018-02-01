@@ -162,5 +162,34 @@ US 02.02.01 As an instructor I can enable/disable a setting showing either "Comp
 |**Priority** | Medium (should do)|
 
 ## Monitor Interface
+Use Case 11:
+
+US 03.01.01 As a participant I can observe O2 saturation, CO2 saturation, blood pressure, and heart rate on the monitor interface (shows both numerical and/or graphical rhythm visual), and also hear the audible tone corresponding to the heart rate and O2 saturation values.
+
+|Use Case Name ||
+|--------------------|----------------------------------|
+|Description:   ||
+|Participating Actors   |Participant|
+|Preconditions  ||
+|Execution Path| ||
+|Exception Path ||
+|Test Description   |TODO|
+|Test Source    |TODO|
+|**Priority** | Medium (should do)|
 
 ## Patient Face Interface
+Use Case 12:
+
+US 04.01.01 As a participant I can observe the simulated facial expression on the face monitor, as well as hear corresponding audio (LOC, colour, and breathing).
+
+
+|Use Case Name ||
+|--------------------|----------------------------------|
+|Description:   ||
+|Participating Actors   |Participant|
+|Preconditions  ||
+|Execution Path| ||
+|Exception Path ||
+|Test Description   |TODO|
+|Test Source    |TODO|
+|**Priority** | Medium (should do)|
