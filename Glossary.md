@@ -35,15 +35,15 @@ simulation through the face monitor and vitals monitor.
 The application's internal modelling of a patients vitals and condition,
 observable through the face monitor and vitals monitor.
 
-## Medical Terms
-### Normal Sinus Rhythm
+### Medical Terms
+#### Normal Sinus Rhythm
 The default heart rhythm.
 
-### Ventricular Tachycardia
+#### Ventricular Tachycardia
 Regular and fast heart rate that arises from improper electrical activity in the ventricles of the heart.
 
-### Ventricular Fibrillation
+#### Ventricular Fibrillation
 When the heart quivers instead of pumping due to disorganized electrical activity in the ventricles. It is a type of cardiac arrhythmia.
 
-### Atrial Fibrillation
+#### Atrial Fibrillation
 An abnormal heart rhythm characterized by rapid and irregular beating of the atria.
