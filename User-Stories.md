@@ -33,7 +33,7 @@ saturation, blood pressure, and heart rate on the monitor interface (shows both 
 ## Patient Interface
 
 **US 04.01.01** As a participant I can observe the simulated facial expression on the face
-monitor (LOC, colour, and breathing).
+monitor, as well as hear corresponding audio (LOC, colour, and breathing).
 
 ## Simulation Specific
 
