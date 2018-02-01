@@ -168,10 +168,10 @@ US 03.01.01 As a participant I can observe O2 saturation, CO2 saturation, blood 
 
 |Use Case Name ||
 |--------------------|----------------------------------|
-|Description:   ||
+|Description:   |Participants should be able to observe changes made by the command interface to O<sub>2</sub> saturation, CO<sub>2</sub> saturation, blood pressure, and heart rate on the monitor interface. As well, there should be audible tones corresponding to the heart rate and O<sub>2</sub> saturation values.|
 |Participating Actors   |Participant|
-|Preconditions  ||
-|Execution Path| ||
+|Preconditions  |Another nearby device is connected with this device and is acting as the Command interface. The current device is on the Monitor interface|
+|Execution Path| |<ol><li>The Command device has enabled some simulation parameters (i.e, heart rate, etc.) and has set there values to something.</li><li>The Monitor device can currently see the output of these set parameters on their device.</li><li>The Command device makes a change to one of it's currently set simulation parameters</li><li>The Monitor device sees a real-time update of these changes to the corresponding parameters (e.g., heart rate rhythm)</li></ol>|
 |Exception Path ||
 |Test Description   |TODO|
 |Test Source    |TODO|
