@@ -7,5 +7,3 @@ Team Members:
 * Colton Begert (coltonbegert)
 * Hugh Craig (hughboi)
 
-# Sprint 1
-
