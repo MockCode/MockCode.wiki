@@ -7,15 +7,15 @@
 <br>
 
 
-|Use Case #1      |AdjustingTemperature|
+|Use Case #1   |Adjusting Temperature|
 |--------------------|----------------------------------|
-|Participating Actors|Instructor|
-|Goal                |To adjust the temperature displayed on the participants monitor|
-|Trigger             |Taps on temperature control|
-|Execution Path| <ol><li>App shows the current temperature</li><li>Instructor taps on the temperature control</li><li>There is a numberpad pop-up that appears</li><li>Instructor enters the desired temperature value and submits</li><li>Temperature on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient monitor is displayed</li><li>The new temperature is showing on the patient's monitor</li></ul>|
-|Preconditions       |Temperature is displaying a current number|
-|Postconditions      |Temperature is displaying the new desired number.|
-|Exceptions          |Invalid number, Out of range|
+|Description:   |Adjusting the temperature displayed on the patient's monitor|
+|Participating Actors   |Instructor|
+|Preconditions  |Temperature is already active on an admissible value|
+|Execution Path |<ol><li>App shows the current temperature</li><li>Instructor taps on the temperature</li><<li>Instructor enters the desired temperature in degrees</li><li>Temperature on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient's monitor is displayed</li><li>The new temperature is displayed on the patient's monitor</li></ol>|
+|Exception Path |Exception #1, #2|
+|Test Description   |TODO|
+|Test Source    |TODO|
 
 
 <br>
@@ -50,7 +50,7 @@
 |Description:   |Switching between patient breathing and non-breathing|
 |Participating Actors   |Instructor|
 |Preconditions  |Breathing is either toggled on or off|
-|Execution Path |<ol><li>Instructor presses on the breathing status button</li><li>The breathing status has switched</li><li>A message confirming the breathing status has changed on the patient's monitor is displayed</li><li>The breathing status has switched on the patient's monitor</li></ol>|
+|Execution Path |<ol><li>Instructor presses on the breathing status button</li><li>The breathing status has switched on control device</li><li>A message confirming the breathing status has changed on the patient's monitor is displayed</li><li>The breathing status has switched on the patient's monitor</li></ol>|
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
@@ -116,4 +116,3 @@
 |Test Source    |TODO|
 
 <br>
-
