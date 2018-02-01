@@ -1,4 +1,4 @@
-#### Control Application
+#### Command Interface
 One of three functionalities of the entire application. In this view an
 instructor is presented with slider bars to control and change the simulated
 patient's vitals.
@@ -7,7 +7,7 @@ patient's vitals.
 The fake torso that a participant iteracts directly with. An instructor observes
 this interaction and may affect the simulation through the control application.
 
-#### Face Monitor
+#### Patient Face Interface
 One of three functionalities of the entire application. In this view a
 participant is presented with the simulated patient's face. There is no direct
 controls in this view; all updates are recieved remotely from the control
@@ -25,7 +25,7 @@ simulation through the face monitor and vitals monitor.
 The application's internal modelling of a patients vitals and condition,
 observable through the face monitor and vitals monitor.
 
-#### Vital Monitor
+#### Vital Monitor Interface
 One of three functionalities of the entire application. In this view a
 participant is presented with the simulated patient's vitals. There is no direct
 controls in this view; all updates are recieved remotely from the control
