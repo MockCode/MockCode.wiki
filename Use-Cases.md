@@ -12,11 +12,11 @@
 ## Login Interface 
 Use Case 1:
 
-US 01.01.01 As a participant/instructor, I am able to view nearby devices connected to the network that are on the application.
+US 01.01.01 As a participant/instructor, I am able to view nearby devices connected to the network that are on the application, and connect with these devices.
 
 |Use Case Name   |View Nearby Devices and Connect|
 |--------------------|----------------------------------|
-|Description:   |Participants/Instructors can view other nearby devices connected on the network and running the application.|
+|Description:   |Participants/Instructors can view other nearby devices connected on the network and running the application, and can connect with these other devices.|
 |Participating Actors   |Instructor|
 |Preconditions  |Application has been started on one or more devices|
 |Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
@@ -27,11 +27,11 @@ US 01.01.01 As a participant/instructor, I am able to view nearby devices connec
 
 Use Case 2:
 
-US 01.02.01 As a participant/instructor, I am able to view nearby devices broadcasting on Bluetooth that are on the application.
+US 01.02.01 As a participant/instructor, I am able to view nearby devices broadcasting on Bluetooth that are on the application, and can connect with these other devices.
 
 |Use Case Name   |View Nearby Devices and Connect (**Bluetooth**)|
 |--------------------|----------------------------------|
-|Description:   |Participants/Instructors can view other nearby devices that are broadcasting on Bluetooth and are running the application.|
+|Description:   |Participants/Instructors can view other nearby devices that are broadcasting on Bluetooth and are running the application, and can connect with these other devices.|
 |Participating Actors   |Instructor|
 |Preconditions  |Application has been started on one or more devices that are broadcasting on Bluetooth|
 |Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
