@@ -1,8 +1,15 @@
-## [Meeting 1](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-January-19,-2019)
+## [Meeting 1](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-January-19,-2018)
 
 January 19, 2018
 
 Braedy Kuzma, Colton Begert, Frederic Sauve-Hoover, Hugh Craig, Jordan Vogel, Noel Corser
 
-## [Meeting 2]()
+Initial meeting, project organization.
 
+## [Meeting 2](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-January-24,-2018)
+
+January 24, 2018
+
+Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma
+
+Framework and technology decisions
