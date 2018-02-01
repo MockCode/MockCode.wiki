@@ -7,6 +7,10 @@ patient's vitals.
 The fake torso that a participant interacts directly with. An instructor observes
 this interaction and may affect the simulation through the control application.
 
+#### Instructor
+The person who uses the control application to control the parameters of the
+simulation.
+
 #### Login Interface
 The main landing page for the app. Displays an interface for managing connections between devices 
 and for choosing the main display page for said device.
@@ -22,10 +26,6 @@ One of three functionalities of the entire application. In this view a
 participant is presented with the simulated patient's face. There is no direct
 controls in this view; all updates are received remotely from the control
 application.
-
-#### Instructor
-The person who uses the control application to control the parameters of the
-simulation.
 
 #### Participant
 The person who affects the simulation through the instructor and observes the
