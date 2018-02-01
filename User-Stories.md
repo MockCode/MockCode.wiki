@@ -2,7 +2,7 @@
 
 ## Login/Main Menu Interface
 
-**US 01.01.01** As a participant, I am able to view nearby devices connected to WiFi or BlueTooth.
+**US 01.01.01** As a participant, I am able to view nearby devices connected on WiFi or broadcasting on BlueTooth.
 
 **US 01.02.01** As a participant, I am able to select which device interface I want to use from the login menu.
 
