@@ -187,7 +187,7 @@ US 04.01.01 As a participant I can observe the simulated facial expression on th
 |Description:   | Participants should be able to observe the simulated facial expression on the Patient Face device, and hear (e.g., heart rate) that are corresponding to the Command device simulation parameters. |
 |Participating Actors   |Participant|
 |Preconditions  |A command device that is nearby and connected to the monitor device has already set some simulation parameters on its device.|
-|Execution Path| |<ol><li>The command device makes a change in simulation parameters which changes the patient face and/or audio of patient</li><li>The Patient Face device observes these changes in face and/or audio.</li></ol>|
+|Execution Path |<ol><li>The command device makes a change in simulation parameters which changes the patient face and/or audio of patient</li><li>The Patient Face device observes these changes in face and/or audio.</li></ol>|
 |Exception Path ||
 |Test Description   |TODO|
 |Test Source    |TODO|
