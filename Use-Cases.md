@@ -23,6 +23,7 @@ US 01.01.01 As a participant/instructor, I am able to view nearby devices connec
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
+|**Priority** | MVP (Must do)|
 
 Use Case 2:
 
@@ -37,6 +38,7 @@ US 01.02.01 As a user, I am able to select which device interface I want to use 
 |Exception Path |Exception #1, #3|
 |Test Description   |TODO|
 |Test Source    |TODO|
+|**Priority** | MVP (Must do) |
 
 Use Case 3:
 
@@ -51,6 +53,7 @@ US 01.02.01 As a user, I can see which devices interfaces (Command, Monitor, or 
 |Exception Path ||
 |Test Description   |TODO|
 |Test Source    |TODO|
+|**Priority** | Medium (Should do) |
 
 ## Command Interface
 
