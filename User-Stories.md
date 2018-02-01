@@ -16,7 +16,7 @@ respiratory rate, and temperature via the control application.
 
 **US 02.02.01** As a participant I can enable/disable a setting showing either "Compressions in-progress", or "Compressions paused" in the interface.
 
-**US 02.03.01** As a participant I want to be able to control the specific heart rhythm (i.e. Tachycardia, Atrial fibrillation etc.)
+**US 02.03.01** As a participant I want to be able to control the specific heart rhythm (i.e. Normal Sinus Rhythm (NSR), Ventricular Tachycardia (VT), Ventricular Fibrillation (VF), etc.), and have this output to the Monitor and Patient Face interfaces.
 
 **US 02.04.01** As a participant I want to be able to change the face displayed on the 
 patient-face screen based on LOC (level of consciousness), colour (e.g., normal or mottled/dead), and breathing (e.g., normal or hypoventilation/gasps).
