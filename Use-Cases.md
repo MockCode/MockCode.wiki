@@ -40,7 +40,7 @@ US 01.02.01 As a participant/instructor, I am able to view nearby devices broadc
 |Test Description   |TODO|
 |Test Source    |TODO|
 |**Priority** | Low (can do)|
-| Issue | [#16](https://github.com/MockCode/MockCode/issues/16) |
+| Issue | [#17](https://github.com/MockCode/MockCode/issues/17) |
 
 Use Case 3:
 
@@ -106,7 +106,7 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 |Test Description   |TODO|
 |Test Source    |TODO|
 |**Priority** | MVP (Must do)|
-| Issue | [#17](https://github.com/MockCode/MockCode/issues/17) |
+| Issue | [#18](https://github.com/MockCode/MockCode/issues/18) |
 
 Use Case 7:
 
