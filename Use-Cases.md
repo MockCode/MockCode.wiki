@@ -42,7 +42,7 @@ US 01.02.01 As a participant/instructor, I am able to view nearby devices broadc
 
 Use Case 3:
 
-US 01.03.01 As a user, I am able to select which device interface I want to use from the login menu (i.e, Command, Monitor, or Patient Face).
+US 01.03.01 As a participant/instructor, I am able to select which device interface I want to use from the login menu (i.e, Command, Monitor, or Patient Face).
 
 |Use Case Name   |Select Device Interface|
 |--------------------|----------------------------------|
@@ -57,7 +57,7 @@ US 01.03.01 As a user, I am able to select which device interface I want to use 
 
 Use Case 4:
 
-US 01.04.01 As a user, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices that I am currently connected too are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
+US 01.04.01 As a participant/instructor, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices that I am currently connected too are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
 
 |Use Case Name   | Current Nearby Interfaces|
 |--------------------|----------------------------------|
