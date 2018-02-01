@@ -1,5 +1,5 @@
 ## Meeting 2
-**Date**: January 22, 2018
+**Date**: January 24, 2018
 <br>**Participants**: Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma
 <br>**Agenda**:
 * Framework
