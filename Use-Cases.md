@@ -10,10 +10,11 @@
 |3  |Device type has already been selected on another connected device|
 
 ## Login Interface 
+Use Case 1:
 
 US 01.01.01 As a user, I am able to view nearby devices connected to the WiFi or broadcasting on BlueTooth.
 
-|Use Case #1   |View Nearby Devices|
+|Use Case Name   |View Nearby Devices|
 |--------------------|----------------------------------|
 |Description:   ||
 |Participating Actors   |Instructor|
@@ -22,10 +23,12 @@ US 01.01.01 As a user, I am able to view nearby devices connected to the WiFi or
 |Exception Path ||
 |Test Description   |TODO|
 |Test Source    |TODO|
+
+Use Case 2:
 
 US 01.02.01 As a user, I am able to select which device interface I want to use from the login menu (i.e, Command, Monitor, or Patient Face).
 
-|Use Case #2   |Select Device Interface|
+|Use Case Name   |Select Device Interface|
 |--------------------|----------------------------------|
 |Description:   ||
 |Participating Actors   |Instructor|
@@ -35,9 +38,11 @@ US 01.02.01 As a user, I am able to select which device interface I want to use 
 |Test Description   |TODO|
 |Test Source    |TODO|
 
+Use Case 3:
+
 US 01.02.01 As a user, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices that I am currently connected too are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
 
-|Use Case #3   | Current Nearby Interfaces|
+|Use Case Name   | Current Nearby Interfaces|
 |--------------------|----------------------------------|
 |Description:   ||
 |Participating Actors   |Instructor|
