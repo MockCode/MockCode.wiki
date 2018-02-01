@@ -54,21 +54,11 @@ US 01.02.01 As a user, I can see which devices interfaces (Command, Monitor, or 
 
 ## Command Interface
 
-|Use Case #1   |Adjusting Temperature|
-|--------------------|----------------------------------|
-|Description:   |Adjusting the temperature displayed on the patient's monitor|
-|Participating Actors   |Instructor|
-|Preconditions  |Temperature is already active on an admissible value|
-|Execution Path |<ol><li>App shows the current temperature</li><li>Instructor taps on the temperature</li><<li>Instructor enters the desired temperature in degrees</li><li>Temperature on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient's monitor is displayed</li><li>The new temperature is displayed on the patient's monitor</li></ol>|
-|Exception Path |Exception #1, #2|
-|Test Description   |TODO|
-|Test Source    |TODO|
+Use Case 4:
 
+US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, blood pressure, respiratory rate, and temperature via the control application.
 
-<br>
-
-
-|Use Case #2   |AdjustingHeartRate|
+|Use Case Name  |AdjustingHeartRate|
 |--------------------|----------------------------------|
 |Description:   |Adjusting the heart-rate displayed on the monitor from the control|
 |Participating Actors   |Instructor|
@@ -78,9 +68,9 @@ US 01.02.01 As a user, I can see which devices interfaces (Command, Monitor, or 
 |Test Description   |TODO|
 |Test Source    |TODO|
 
-<br>
+Use Case 5
 
-|Use Case #3    |Adjusting Blood Pressure|
+|Use Case Name |Adjusting Blood Pressure|
 |--------------------|----------------------------------|
 |Description:   |Adjusting the blood pressure displayed on the monitor from the control|
 |Participating Actors   |Instructor|
