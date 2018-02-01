@@ -1,5 +1,13 @@
+|Exception Number |Description |
+|----------------|-------------|
+|1  |There was a connection error between devices|
+|2  |The number entered was out of the possible range|
+|3  |Device type has already been selected on another connected device|
 
-|Use Case Name       |AdjustingTemperature|
+<br>
+
+
+|Use Case #1      |AdjustingTemperature|
 |--------------------|----------------------------------|
 |Participating Actors|Instructor|
 |Goal                |To adjust the temperature displayed on the participants monitor|
@@ -12,51 +20,73 @@
 
 <br>
 
-|Use Case Name       |AdjustingHeartRate|
-|--------------------|----------------------------------|
-|Participating Actors|Instructor|
-|Goal                |To adjust the displayed heart rate on the participants monitor|
-|Trigger             |Taps on heart rate control|
-|Preconditions       |Heart rate is at a current state and rate|
-|Postconditions      |Heart rate is at a potentially new state and rate|
-|Exceptions          |Invalid number, Number out of range|
 
-
-<br>
-
-
-|Use Case #1     |AdjustingHeartRate|
+|Use Case #2   |AdjustingHeartRate|
 |--------------------|----------------------------------|
 |Description:   |Adjusting the heart-rate displayed on the monitor from the control|
 |Participating Actors   |Instructor|
 |Preconditions  |Heart rate is at a current state and rate|
-|Execution Path |<ol><li>App shows the current heart rate and state</li><li>Instructor taps on the heart rate control</li><li>Instrcutor selects from a set of waveforms reflecting different states of the heart</li><li>Instructor enters the desired beats per minute</li><li>Heart rate on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient monitor is displayed</li><li>A new waveform and frequency is displayed on the patient's monitor</li></ol>|
+|Execution Path |<ol><li>App shows the current heart rate and state</li><li>Instructor taps on the heart rate control</li><<li>Instructor enters the desired beats per minute</li><li>Heart rate on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient monitor is displayed</li><li>The new frequency is displayed on the patient's monitor</li></ol>|
 |Exception Path |Exception #1|
-|Test Description   |???|
-|Test Source    |link to test when it's developed|
+|Test Description   |TODO|
+|Test Source    |TODO|
 
 <br>
 
-|Use Case #2    |Adjusting Blood Pressure|
+|Use Case #3    |Adjusting Blood Pressure|
 |--------------------|----------------------------------|
 |Description:   |Adjusting the blood pressure displayed on the monitor from the control|
 |Participating Actors   |Instructor|
 |Preconditions  |Blood pressure is at a current systolic and disystolic pressure|
 |Execution Path |<ol><li>App shows the current blood pressure values</li><li>Instructor taps on the blood pressure</li><li>Instrcutor selects systolic or disystolic pressure to adjust</li><li>Instructor enters the desired pressure</li><li>Blood pressure on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient monitor is displayed</li><li>The new blood pressure is displayed patient's monitor</li></ol>|
 |Exception Path |Exception #1|
-|Test Description   |???|
-|Test Source    |link to test when it's developed|
+|Test Description   |TODO|
+|Test Source    |TODO|
 
 <br>
 
-|Use Case #3      |Toggling breathing status|
+|Use Case #4      |Toggling breathing status|
 |--------------------|----------------------------------|
 |Description:   |Switching between patient breathing and non-breathing|
 |Participating Actors   |Instructor|
 |Preconditions  |Breathing is either toggled on or off|
 |Execution Path |<ol><li>Instructor presses on the breathing status button</li><li>The breathing status has switched</li><li>A message confirming the breathing status has changed on the patient's monitor is displayed</li><li>The breathing status has switched on the patient's monitor</li></ol>|
 |Exception Path |Exception #1|
-|Test Description   |???|
-|Test Source    |link to test when it's developed|
+|Test Description   |TODO|
+|Test Source    |TODO|
 
 <br>
+
+|Use Case #5      |Adjust heart beat waveform|
+|--------------------|----------------------------------|
+|Description:   |Switches between a selection of different heartbeat waveforms|
+|Participating Actors   |Instructor|
+|Preconditions  |The heartrate is already carrying out a selected waveform pattern|
+|Execution Path |<ol><li>Instructor presses on the heart rate selection button</li><li>A menu of the available waveforms is displayed</li><li>The instructor selects the desired waveform</li><li>A message is displayed showing that the change in waveform was successful</li><li>The patient's monitor is now showing the new waveform for the heart beat</li></ol>|
+|Exception Path |Exception #1|
+|Test Description   |TODO|
+|Test Source    |TODO|
+
+<br>
+
+|Use Case #6      |Connecting Devices|
+|--------------------|----------------------------------|
+|Description:   |Instructor |
+|Participating Actors   |Instructor|
+|Preconditions  |Application has been started on one or more devices|
+|Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
+|Exception Path |Exception #1|
+|Test Description   |TODO|
+|Test Source    |TODO|
+
+<br>
+
+|Use Case #6      |Setting device purpose|
+|--------------------|----------------------------------|
+|Description:   |Choosing if the device will be a vital monitor, facial monitor, or master device|
+|Participating Actors   |Instructor|
+|Preconditions  |The application has been started and connected the other devices|
+|Execution Path |<ol><li>Instructor will press the button of the role this device will be enacting</li><li>The device will display the corresponding screen</li><li>A message will display that the current role is successfully connected</li></ol>|
+|Exception Path |Exception #1, #3|
+|Test Description   |TODO|
+|Test Source    |TODO|
