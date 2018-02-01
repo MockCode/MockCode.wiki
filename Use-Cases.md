@@ -56,9 +56,9 @@ US 01.02.01 As a user, I can see which devices interfaces (Command, Monitor, or 
 
 Use Case 4:
 
-US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, blood pressure, respiratory rate, and temperature via the control application.
+US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, and blood pressure.
 
-|Use Case Name  |AdjustingHeartRate|
+|Use Case Name  |Adjusting Heart Rate|
 |--------------------|----------------------------------|
 |Description:   |Adjusting the heart-rate displayed on the monitor from the control|
 |Participating Actors   |Instructor|
@@ -68,7 +68,9 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 |Test Description   |TODO|
 |Test Source    |TODO|
 
-Use Case 5
+Use Case 5:
+
+US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, and blood pressure.
 
 |Use Case Name |Adjusting Blood Pressure|
 |--------------------|----------------------------------|
@@ -80,9 +82,9 @@ Use Case 5
 |Test Description   |TODO|
 |Test Source    |TODO|
 
-<br>
+Use Case 6:
 
-|Use Case #4      |Toggling breathing status|
+|Use Case Name |Toggling breathing status|
 |--------------------|----------------------------------|
 |Description:   |Switching between patient breathing and non-breathing|
 |Participating Actors   |Instructor|
@@ -92,9 +94,11 @@ Use Case 5
 |Test Description   |TODO|
 |Test Source    |TODO|
 
-<br>
+Use case 7:
 
-|Use Case #5      |Adjust heart beat waveform|
+US 02.03.01 As an instructor I want to be able to control the specific heart rhythm (i.e. Normal Sinus Rhythm (NSR), Ventricular Tachycardia (VT), Ventricular Fibrillation (VF), etc.), and have this output to the Monitor and Patient Face interfaces.
+
+|Use Case Name |Adjust Heartbeat Wave Form|
 |--------------------|----------------------------------|
 |Description:   |Switches between a selection of different heartbeat waveforms|
 |Participating Actors   |Instructor|
