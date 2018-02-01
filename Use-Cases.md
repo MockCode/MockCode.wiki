@@ -90,3 +90,30 @@
 |Exception Path |Exception #1, #3|
 |Test Description   |TODO|
 |Test Source    |TODO|
+
+<br>
+
+|Use Case #7    |Changing facial expression|
+|--------------------|----------------------------------|
+|Description:   |Changing the displayed facial expression on the simulated patient|
+|Participating Actors   |Instructor|
+|Preconditions  |There is currently a facial expression being displayed displayed|
+|Execution Path |<ol><li>Instructor will press the face control button</li><li>The instructor will select the desired face from the list of available choices</li><li>A message will be displayed that the face has been successfully been displayed on the simulation</li><li>The face simulation monitor will now display the selected face</li></ol>|
+|Exception Path |Exception #1|
+|Test Description   |TODO|
+|Test Source    |TODO|
+
+<br>
+
+|Use Case #8    |Changing compressions status|
+|--------------------|----------------------------------|
+|Description:   |Changing the displayed status of compressions|
+|Participating Actors   |Instructor|
+|Preconditions  |There is a current status of the compressions already active|
+|Execution Path |<ol><li>The instructor presses on the current status of the compression</li><li>The application will display a confirmation to switch the status to on/off</li><li>A message will be displayed that the compression status has successfully been changed</li></ol>|
+|Exception Path |Exception #1|
+|Test Description   |TODO|
+|Test Source    |TODO|
+
+<br>
+
