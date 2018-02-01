@@ -27,7 +27,7 @@ patient-face screen based on LOC (level of consciousness), colour (e.g., normal 
 
 **US 03.01.01** As a participant I can observe O<sub>2</sub> saturation, CO<sub>2</sub>
 saturation, blood pressure, heart rate, respiratory rate, and temperature on the
-vitals monitor.
+vitals monitor (shows both numerical and/or graphical rhythm visual).
 
 ## Patient Interface
 
