@@ -37,6 +37,9 @@ observable through the face monitor and vitals monitor.
 
 ---
 ### Medical Terms
+#### Atrial Fibrillation
+An abnormal heart rhythm characterized by rapid and irregular beating of the atria.
+
 #### Normal Sinus Rhythm
 The default heart rhythm.
 
@@ -45,6 +48,3 @@ Regular and fast heart rate that arises from improper electrical activity in the
 
 #### Ventricular Fibrillation
 When the heart quivers instead of pumping due to disorganized electrical activity in the ventricles. It is a type of cardiac arrhythmia.
-
-#### Atrial Fibrillation
-An abnormal heart rhythm characterized by rapid and irregular beating of the atria.
