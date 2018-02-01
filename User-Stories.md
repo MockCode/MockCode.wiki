@@ -2,35 +2,35 @@
 
 ## Login/Main Menu Interface
 
-US 01.01.01 As a participant, I am able to view nearby devices connected to WiFi or BlueTooth.
+**US 01.01.01** As a participant, I am able to view nearby devices connected to WiFi or BlueTooth.
 
-US 01.02.01 As a participant, I am able to select which device interface I want to use from the login mUenu.
+**US 01.02.01** As a participant, I am able to select which device interface I want to use from the login mUenu.
 
-US 01.02.01 As a participant, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices I am connected to are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
+**US 01.02.01** As a participant, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices I am connected to are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
 
 ## Command Interface
 
-US 02.01.01 As a participant I want to be able to change simulation parameters: heart
+**US 02.01.01** As a participant I want to be able to change simulation parameters: heart
 rate, O<sub>2</sub> saturation, CO<sub>2</sub> saturation, blood pressure,
 respiratory rate, and temperature via the control application.
 
-US 02.02.01 As a participant I can enable/disable by button (or slider) for "Compressions in-progress", and "Compressions paused".
+**US 02.02.01** As a participant I can enable/disable by button (or slider) for "Compressions in-progress", and "Compressions paused".
 
-US 02.03.01 As a participant I want to be able to control the specific heart rhythm (i.e. Tachycardia, Atrial fibrillation etc.)
+**US 02.03.01** As a participant I want to be able to control the specific heart rhythm (i.e. Tachycardia, Atrial fibrillation etc.)
 
-US 02.04.01 As a participant I want to be able to change the face displayed on the 
+**US 02.04.01** As a participant I want to be able to change the face displayed on the 
 patient-face screen based on LOC (level of consciousness), colour (e.g., normal or mottled/dead), and breathing (e.g., normal or hypoventilation/gasps).
 
-US 02.05.01 As a participant I want to be able to connect three tablets or two tablets
+**US 02.05.01** As a participant I want to be able to connect three tablets or two tablets
 and one phone together to form the full simulation.
 
 ## Monitor Interface
 
-US 03.01.01 As a participant I can observe O<sub>2</sub> saturation, CO<sub>2</sub>
+**US 03.01.01** As a participant I can observe O<sub>2</sub> saturation, CO<sub>2</sub>
 saturation, blood pressure, heart rate, respiratory rate, and temperature on the
 vitals monitor.
 
 ## Patient Interface
 
-US 04.01.01 As a participant I can observe the simulated facial expression on the face
+**US 04.01.01** As a participant I can observe the simulated facial expression on the face
 monitor.
