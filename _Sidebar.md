@@ -9,7 +9,7 @@
     * [Glossary](https://github.com/MockCode/MockCode/wiki/Glossary)
     * References 
     * Meeting Minutes
-        * January 22
+        * [January 19, 2018](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-2018-1-19)
 * Grades
 
     
