@@ -1,3 +1,4 @@
+[Login/Main Menu Interface](#login/main-menu-interface)<br>
 |Exception Number |Description |
 |----------------|-------------|
 |1  |There was a connection error between devices|
@@ -6,6 +7,7 @@
 
 <br>
 
+## Login/Main Menu Interface
 
 |Use Case #1   |Adjusting Temperature|
 |--------------------|----------------------------------|
