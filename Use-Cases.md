@@ -12,6 +12,7 @@
 ## Login Interface
 
 US 01.01.01 As a user, I am able to view nearby devices connected to the WiFi or broadcasting on BlueTooth.
+
 |Use Case #1   |View Nearby Devices|
 |--------------------|----------------------------------|
 |Description:   |Adjusting the temperature displayed on the patient's monitor|
