@@ -12,7 +12,7 @@
 ## Login Interface 
 Use Case 1:
 
-US 01.01.01 As a user, I am able to view nearby connected devices that are on the application.
+US 01.01.01 As a participant/instructor, I am able to view nearby devices connected to the network that are on the application.
 
 |Use Case Name   |View Nearby Devices and Connect|
 |--------------------|----------------------------------|
@@ -27,7 +27,22 @@ US 01.01.01 As a user, I am able to view nearby connected devices that are on th
 
 Use Case 2:
 
-US 01.02.01 As a user, I am able to select which device interface I want to use from the login menu (i.e, Command, Monitor, or Patient Face).
+US 01.02.01 As a participant/instructor, I am able to view nearby devices broadcasting on Bluetooth that are on the application.
+
+|Use Case Name   |View Nearby Devices and Connect|
+|--------------------|----------------------------------|
+|Description:   |Participants/Instructors can view other nearby devices connected on the network and running the application.|
+|Participating Actors   |Instructor|
+|Preconditions  |Application has been started on one or more devices|
+|Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
+|Exception Path |Exception #1|
+|Test Description   |TODO|
+|Test Source    |TODO|
+|**Priority** | MVP (Must do)|
+
+Use Case 3:
+
+US 01.03.01 As a user, I am able to select which device interface I want to use from the login menu (i.e, Command, Monitor, or Patient Face).
 
 |Use Case Name   |Select Device Interface|
 |--------------------|----------------------------------|
@@ -40,9 +55,9 @@ US 01.02.01 As a user, I am able to select which device interface I want to use 
 |Test Source    |TODO|
 |**Priority** | MVP (Must do) |
 
-Use Case 3:
+Use Case 4:
 
-US 01.03.01 As a user, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices that I am currently connected too are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
+US 01.04.01 As a user, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices that I am currently connected too are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
 
 |Use Case Name   | Current Nearby Interfaces|
 |--------------------|----------------------------------|
@@ -57,7 +72,7 @@ US 01.03.01 As a user, I can see which devices interfaces (Command, Monitor, or 
 
 ## Command Interface
 
-Use Case 4:
+Use Case 5:
 
 US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, and blood pressure.
 
@@ -72,7 +87,7 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 |Test Source    |TODO|
 |**Priority** | MVP (Must do)|
 
-Use Case 5:
+Use Case 6:
 
 US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, and blood pressure.
 
@@ -87,7 +102,7 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 |Test Source    |TODO|
 |**Priority** | MVP (Must do)|
 
-Use Case 6:
+Use Case 7:
 
 |Use Case Name |Toggling breathing status|
 |--------------------|----------------------------------|
@@ -100,7 +115,7 @@ Use Case 6:
 |Test Source    |TODO|
 |**Priority** | Low (could do) |
 
-Use case 7:
+Use case 8:
 
 US 02.03.01 As an instructor I want to be able to control the specific heart rhythm (i.e. Normal Sinus Rhythm (NSR), Ventricular Tachycardia (VT), Ventricular Fibrillation (VF), etc.), and have this output to the Monitor and Patient Face interfaces.
 
@@ -115,7 +130,7 @@ US 02.03.01 As an instructor I want to be able to control the specific heart rhy
 |Test Source    |TODO|
 |**Priority** | Medium (should do) |
 
-Use Case 8:
+Use Case 9:
 
 US 02.04.01 As an instructor I want to be able to change the face displayed on the 
 patient-face screen based on LOC (level of consciousness), colour (e.g., normal or mottled/dead), and breathing (e.g., normal or hypoventilation/gasps).
@@ -131,7 +146,7 @@ patient-face screen based on LOC (level of consciousness), colour (e.g., normal 
 |Test Source    |TODO|
 |**Priority** | MVP (Must do)|
 
-Use Case 9:
+Use Case 10:
 
 US 02.02.01 As an instructor I can enable/disable a setting showing either "Compressions in-progress", or "Compressions paused" in the interface.
 
