@@ -23,6 +23,8 @@ patient-face screen based on LOC (level of consciousness), colour (e.g., normal 
 
 **US 02.05.01** As an instructor, I want to be able to enable/disable simulation parameters (i.e., heart rhythm, BP, etc.) by double-tapping anywhere on it; sliders may only be adjusted while enabled.
 
+**US 02.06.01** As an instructor, I want to be able to select from a list of airway equipment, which will display on the Patient Face interface
+
 ## Monitor Interface
 
 **US 03.01.01** As a participant I can observe O<sub>2</sub> saturation, CO<sub>2</sub>
