@@ -1,4 +1,3 @@
-# Meeting Minutes
 ## Meeting 1
 **Date**: January 19, 2018
 <br>**Participants**: Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma, Noel Corser
