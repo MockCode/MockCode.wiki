@@ -29,16 +29,16 @@ Use Case 2:
 
 US 01.02.01 As a participant/instructor, I am able to view nearby devices broadcasting on Bluetooth that are on the application.
 
-|Use Case Name   |View Nearby Devices and Connect|
+|Use Case Name   |View Nearby Devices and Connect (**Bluetooth**)|
 |--------------------|----------------------------------|
-|Description:   |Participants/Instructors can view other nearby devices connected on the network and running the application.|
+|Description:   |Participants/Instructors can view other nearby devices that are broadcasting on Bluetooth and are running the application.|
 |Participating Actors   |Instructor|
-|Preconditions  |Application has been started on one or more devices|
+|Preconditions  |Application has been started on one or more devices that are broadcasting on Bluetooth|
 |Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
-|**Priority** | MVP (Must do)|
+|**Priority** | Low (can do)|
 
 Use Case 3:
 
