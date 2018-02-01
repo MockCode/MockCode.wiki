@@ -1,4 +1,7 @@
 [Login/Main Menu Interface](#login-main-menu-interface)<br>
+[Command Interface](#command-interface)<br>
+[Monitor Interface](#monitor-interface)<br>
+[Patient Face Interface](#patient-face-interface)
 
 |Exception Number |Description |
 |----------------|-------------|
@@ -9,6 +12,8 @@
 <br>
 
 ## Login/Main Menu Interface
+
+## Command Interface
 
 |Use Case #1   |Adjusting Temperature|
 |--------------------|----------------------------------|
