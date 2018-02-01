@@ -18,7 +18,7 @@ US 01.01.01 As a participant/instructor, I am able to view nearby devices connec
 |--------------------|----------------------------------|
 |Description:   |Participants/Instructors can view other nearby devices connected on the network and running the application, and can connect with these other devices.|
 |Participating Actors   |Instructor|
-|Preconditions  |Application has been started on one or more devices|
+|Preconditions  |Application has been started on one or more devices that are connected to the network|
 |Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
 |Exception Path |Exception #1|
 |Test Description   |TODO|
@@ -63,8 +63,8 @@ US 01.04.01 As a participant/instructor, I can see which devices interfaces (Com
 |--------------------|----------------------------------|
 |Description:   |A list is shown of the different device interfaces. An indicator shows whether a certain interface is currently attended by a nearby connected device, or the current device.|
 |Participating Actors   |Instructor|
-|Preconditions  |The application has been started. Other devices are nearby and connected with the current device.|
-|Execution Path ||
+|Preconditions  |The application has been started and is on the Login/Main Menu interface. Other devices are nearby and connected with the current device.|
+|Execution Path |<ol><li>One of the other devices selects a device interface</li><li>A check mark indicator appears on the current device under the list of device interfaces for the corresponding device interface selected by the other device</li></ol>|
 |Exception Path ||
 |Test Description   |TODO|
 |Test Source    |TODO|
