@@ -38,7 +38,7 @@ US 01.02.01 As a user, I am able to select which device interface I want to use 
 |Test Description   |TODO|
 |Test Source    |TODO|
 
-Use Case 4:
+Use Case 3:
 
 US 01.02.01 As a user, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices that I am currently connected too are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
 
@@ -54,7 +54,7 @@ US 01.02.01 As a user, I can see which devices interfaces (Command, Monitor, or 
 
 ## Command Interface
 
-Use Case 5:
+Use Case 4:
 
 US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, and blood pressure.
 
@@ -68,7 +68,7 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 |Test Description   |TODO|
 |Test Source    |TODO|
 
-Use Case 6:
+Use Case 5:
 
 US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, and blood pressure.
 
@@ -82,7 +82,7 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 |Test Description   |TODO|
 |Test Source    |TODO|
 
-Use Case 7:
+Use Case 6:
 
 |Use Case Name |Toggling breathing status|
 |--------------------|----------------------------------|
@@ -94,7 +94,7 @@ Use Case 7:
 |Test Description   |TODO|
 |Test Source    |TODO|
 
-Use case 8:
+Use case 7:
 
 US 02.03.01 As an instructor I want to be able to control the specific heart rhythm (i.e. Normal Sinus Rhythm (NSR), Ventricular Tachycardia (VT), Ventricular Fibrillation (VF), etc.), and have this output to the Monitor and Patient Face interfaces.
 
@@ -108,7 +108,7 @@ US 02.03.01 As an instructor I want to be able to control the specific heart rhy
 |Test Description   |TODO|
 |Test Source    |TODO|
 
-Use Case 9:
+Use Case 8:
 
 US 02.04.01 As an instructor I want to be able to change the face displayed on the 
 patient-face screen based on LOC (level of consciousness), colour (e.g., normal or mottled/dead), and breathing (e.g., normal or hypoventilation/gasps).
@@ -123,7 +123,7 @@ patient-face screen based on LOC (level of consciousness), colour (e.g., normal 
 |Test Description   |TODO|
 |Test Source    |TODO|
 
-Use Case 10:
+Use Case 9:
 
 US 02.02.01 As an instructor I can enable/disable a setting showing either "Compressions in-progress", or "Compressions paused" in the interface.
 
