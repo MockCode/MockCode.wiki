@@ -15,11 +15,11 @@ US 01.01.01 As a user, I am able to view nearby devices connected to the WiFi or
 
 |Use Case #1   |View Nearby Devices|
 |--------------------|----------------------------------|
-|Description:   |Adjusting the temperature displayed on the patient's monitor|
+|Description:   ||
 |Participating Actors   |Instructor|
-|Preconditions  |Temperature is already active on an admissible value|
+|Preconditions  ||
 |Execution Path |<ol><li>App shows the current temperature</li><li>Instructor taps on the temperature</li><<li>Instructor enters the desired temperature in degrees</li><li>Temperature on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient's monitor is displayed</li><li>The new temperature is displayed on the patient's monitor</li></ol>|
-|Exception Path |Exception #1, #2|
+|Exception Path ||
 |Test Description   |TODO|
 |Test Source    |TODO|
 
