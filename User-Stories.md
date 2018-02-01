@@ -1,5 +1,9 @@
 # User Stories
 
+## Login/Main Menu Interface
+
+1. 
+
 ## Command Interface
 
 1. As an instructor I want to be able to change simulation parameters: heart
