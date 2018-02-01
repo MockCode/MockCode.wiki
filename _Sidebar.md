@@ -8,7 +8,7 @@
     * [Release Plan](https://github.com/MockCode/MockCode/wiki/Release-Planning)
     * [Glossary](https://github.com/MockCode/MockCode/wiki/Glossary)
     * References 
-    * Meeting Minutes
+    * [Meeting Minutes](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes)
         * [January 19, 2018](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-January-19,-2019)
 * Grades
 
