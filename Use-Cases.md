@@ -46,9 +46,9 @@ US 01.02.01 As a user, I can see which devices interfaces (Command, Monitor, or 
 
 |Use Case Name   | Current Nearby Interfaces|
 |--------------------|----------------------------------|
-|Description:   ||
+|Description:   |A list is shown of the different device interfaces. An indicator shows whether a certain interface is currently attended by a nearby connected device, or the current device.|
 |Participating Actors   |Instructor|
-|Preconditions  ||
+|Preconditions  |The application has been started. Other devices are nearby and connected with the current device.|
 |Execution Path ||
 |Exception Path ||
 |Test Description   |TODO|
