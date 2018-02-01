@@ -166,7 +166,7 @@ Use Case 11:
 
 US 03.01.01 As a participant I can observe O2 saturation, CO2 saturation, blood pressure, and heart rate on the monitor interface (shows both numerical and/or graphical rhythm visual), and also hear the audible tone corresponding to the heart rate and O2 saturation values.
 
-|Use Case Name ||
+|Use Case Name | Observe/Hear Simulation Parameters |
 |--------------------|----------------------------------|
 |Description:   |Participants should be able to observe changes made by the command interface to O<sub>2</sub> saturation, CO<sub>2</sub> saturation, blood pressure, and heart rate on the monitor interface. As well, there should be audible tones corresponding to the heart rate and O<sub>2</sub> saturation values.|
 |Participating Actors   |Participant|
