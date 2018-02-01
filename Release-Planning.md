@@ -8,3 +8,7 @@
 * Braedy Kuzma: Login Interface
 * Jordan Vogel: Patient Interface and Vital Monitor Interface
 
+
+### Project Board (Kanban)
+
+Our [Kanban](https://github.com/MockCode/MockCode/projects/1?) tracks issues at a more fine grain detail then user stories and the want chart. Day to day issues are added here to keep the project and objectives aligned between members.
