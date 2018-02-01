@@ -5,5 +5,6 @@
 [React Native](https://facebook.github.io/react-native/) - Framework for multiplatform development using javascript. Developed by Facebook.
 
 ## Libraries
-
-Currently None are used.
+ N/A
+## Licenses
+N/A
