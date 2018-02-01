@@ -12,11 +12,11 @@
 ## Login Interface 
 Use Case 1:
 
-US 01.01.01 As a participant/instructor, I am able to view nearby devices connected to the WiFi or broadcasting on BlueTooth.
+US 01.01.01 As a user, I am able to view nearby connected devices that are on the application.
 
 |Use Case Name   |View Nearby Devices and Connect|
 |--------------------|----------------------------------|
-|Description:   |Participants/Instructors can view other nearby devices connected to the same network or broadcasting on BlueTooth, and can connect with these other devices.|
+|Description:   |Participants/Instructors can view other nearby devices connected on the network and running the application.|
 |Participating Actors   |Instructor|
 |Preconditions  |Application has been started on one or more devices|
 |Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
@@ -42,7 +42,7 @@ US 01.02.01 As a user, I am able to select which device interface I want to use 
 
 Use Case 3:
 
-US 01.02.01 As a user, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices that I am currently connected too are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
+US 01.03.01 As a user, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices that I am currently connected too are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
 
 |Use Case Name   | Current Nearby Interfaces|
 |--------------------|----------------------------------|
