@@ -1,5 +1,5 @@
 * [Home](https://github.com/MockCode/MockCode/wiki)
-* [README](https://github.com/MockCode/MockCode/wiki/README)
+* [README](https://github.com/MockCode/MockCode/blob/master/README.md)
 * Sprint 1
     * [User Stories](https://github.com/MockCode/MockCode/wiki/User-Stories)
     * [Use Case Description](https://github.com/MockCode/MockCode/wiki/Use-Cases)
