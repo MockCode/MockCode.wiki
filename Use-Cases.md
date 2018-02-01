@@ -18,7 +18,31 @@ US 01.01.01 As a user, I am able to view nearby devices connected to the WiFi or
 |Description:   ||
 |Participating Actors   |Instructor|
 |Preconditions  ||
-|Execution Path |<ol><li>App shows the current temperature</li><li>Instructor taps on the temperature</li><<li>Instructor enters the desired temperature in degrees</li><li>Temperature on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient's monitor is displayed</li><li>The new temperature is displayed on the patient's monitor</li></ol>|
+|Execution Path ||
+|Exception Path ||
+|Test Description   |TODO|
+|Test Source    |TODO|
+
+US 01.02.01 As a user, I am able to select which device interface I want to use from the login menu (i.e, Command, Monitor, or Patient Face).
+
+|Use Case #2   |Select Device Interface|
+|--------------------|----------------------------------|
+|Description:   ||
+|Participating Actors   |Instructor|
+|Preconditions  ||
+|Execution Path ||
+|Exception Path ||
+|Test Description   |TODO|
+|Test Source    |TODO|
+
+US 01.02.01 As a user, I can see which devices interfaces (Command, Monitor, or Patient Face) other nearby devices that I am currently connected too are currently viewing (e.g., a nearby Ipad you are connected with over BlueTooth is currently on the Command Interface, and you are notified of this on the menu).
+
+|Use Case #3   | Current Nearby Interfaces|
+|--------------------|----------------------------------|
+|Description:   ||
+|Participating Actors   |Instructor|
+|Preconditions  ||
+|Execution Path ||
 |Exception Path ||
 |Test Description   |TODO|
 |Test Source    |TODO|
