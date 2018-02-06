@@ -36,19 +36,19 @@ observable through the face monitor and vitals monitor.
 
 ---
 ### Medical Terms
-### Respiratory Rate
+#### Respiratory Rate
 The rate of breathing, measured in number of breaths taken per minute.
 
-### Heart rate
+#### Heart rate
 The frequency of the heart beating, measured in beats per minute.
 
-### O2 Saturation
+#### O2 Saturation
 The percentage of oxygen in the blood stream, measured in a percentage relative to full saturation or 100%.
 
-### Blood Pressure
+#### Blood Pressure
 The pressure of the blood within the circulatory system, represented as two numbers systolic/diastolic, and measured in mmHg.
 
-### Systolic/Diastolic Pressure
+#### Systolic/Diastolic Pressure
 Systolic is the maximum pressure during one heart beat, Diastolic is the minimum pressure between two beats
 
 #### Atrial Fibrillation
