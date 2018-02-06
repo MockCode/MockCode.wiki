@@ -4,7 +4,7 @@
 
 **US 01.01.01** As a participant/instructor, I am able to view nearby devices connected to the network that are on the application, and pair with these devices.
 
-**US 01.02.01** As a participant/instructor, I am able to view nearby devices broadcasting on Bluetooth that are on the application, and connect with these devices.
+**US 01.02.01** As a participant/instructor, I am able to view nearby devices broadcasting on Bluetooth that are on the application, and pair with these devices.
 
 **US 01.03.01** As a participant/instructor, I am able to select which device interface I want to use from the login menu (i.e, Command, Monitor, or Patient Face).
 
