@@ -28,8 +28,7 @@ controls in this view; all updates are received remotely from the control
 application.
 
 #### Participant
-The person who affects the simulation through the instructor and observes the
-simulation through the face monitor and vitals monitor.
+The person who observes the simulation through the patient face monitor and vitals monitor.
 
 #### Simulation
 The application's internal modelling of a patients vitals and condition,
