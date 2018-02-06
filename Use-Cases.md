@@ -12,7 +12,7 @@
 ## Login Interface
 Use Case 1:
 
-US 01.01.01 As a participant/instructor, I am able to view nearby devices connected to the network that are on the application, and connect with these devices.
+US 01.01.01 As a participant/instructor, I am able to view nearby devices connected to the network that are on the application, and pair with these devices.
 
 |Use Case Name   |View Nearby Devices and Connect|
 |--------------------|----------------------------------|
@@ -28,7 +28,7 @@ US 01.01.01 As a participant/instructor, I am able to view nearby devices connec
 
 Use Case 2:
 
-US 01.02.01 As a participant/instructor, I am able to view nearby devices broadcasting on Bluetooth that are on the application, and can connect with these other devices.
+US 01.02.01 As a participant/instructor, I am able to view nearby devices broadcasting on Bluetooth that are on the application, and pair with these devices.
 
 |Use Case Name   |View Nearby Devices and Connect (**Bluetooth**)|
 |--------------------|----------------------------------|
