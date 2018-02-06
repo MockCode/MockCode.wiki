@@ -1,3 +1,4 @@
+### Application Specific Terms
 #### Command Interface
 One of three functionalities of the entire application. In this view an
 instructor is presented with slider bars to control and change the simulated
