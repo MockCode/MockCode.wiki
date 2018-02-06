@@ -2,7 +2,7 @@
 
 ## Login/Main Menu Interface
 
-**US 01.01.01** As a participant/instructor, I am able to view nearby devices connected to the network that are on the application, and connect with these devices.
+**US 01.01.01** As a participant/instructor, I am able to view nearby devices connected to the network that are on the application, and pair with these devices.
 
 **US 01.02.01** As a participant/instructor, I am able to view nearby devices broadcasting on Bluetooth that are on the application, and connect with these devices.
 
@@ -24,7 +24,7 @@ patient-face screen based on LOC (level of consciousness), colour (e.g., normal 
 
 **US 02.05.01** As an instructor, I want to be able to enable/disable simulation parameters (i.e., heart rhythm, BP, etc.) by double-tapping anywhere on it; sliders may only be adjusted while enabled.
 
-**US 02.06.01** As an instructor, I want to be able to select from a list of airway equipment, which will display on the Patient Face interface
+**US 02.06.01** As an instructor, I want to be able to select from a list of airway equipment, which will display on the Patient Face interface.
 
 ## Monitor Interface
 
@@ -35,6 +35,8 @@ saturation, blood pressure, and heart rate on the monitor interface (shows both 
 
 **US 04.01.01** As a participant I can observe the simulated facial expression on the face
 monitor, as well as hear corresponding audio (LOC, colour, and breathing).
+
+**US 04.02.01** As a participant I can observe the currently displayed air equipment set by the instructor on the command interface.
 
 ## Simulation Specific
 
