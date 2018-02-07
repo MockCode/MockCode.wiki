@@ -78,7 +78,7 @@ US 01.04.01 As a participant/instructor, I can see which devices interfaces (Com
 
 Use Case 5:
 
-US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, and blood pressure.
+US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, and blood pressure using sliders on the interface.
 
 |Use Case Name  |Adjusting Heart Rate|
 |--------------------|----------------------------------|
@@ -94,7 +94,7 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 
 Use Case 6:
 
-US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, and blood pressure.
+US 02.01.01 As an instructor I want to be able to change simulation parameters: heart rate, O2 saturation, CO2 saturation, and blood pressure using sliders on the interface.
 
 |Use Case Name |Adjusting Blood Pressure|
 |--------------------|----------------------------------|
