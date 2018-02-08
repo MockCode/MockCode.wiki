@@ -17,7 +17,7 @@ US 01.01.01 As a participant/instructor, I am able to view nearby devices connec
 |Use Case Name   |View Nearby Devices and Connect|
 |--------------------|----------------------------------|
 |Description:   |Participants/Instructors can view other nearby devices connected on the network and running the application, and can connect with these other devices.|
-|Participating Actors   |Instructor|
+|Participating Actors   |Instructor/Participants|
 |Preconditions  |Application has been started on one or more devices that are connected to the network|
 |Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
 |Exception Path |Exception #1|
@@ -33,7 +33,7 @@ US 01.02.01 As a participant/instructor, I am able to view nearby devices broadc
 |Use Case Name   |View Nearby Devices and Connect (**Bluetooth**)|
 |--------------------|----------------------------------|
 |Description:   |Participants/Instructors can view other nearby devices that are broadcasting on Bluetooth and are running the application, and can connect with these other devices.|
-|Participating Actors   |Instructor|
+|Participating Actors   |Instructor/Participants|
 |Preconditions  |Application has been started on one or more devices that are broadcasting on Bluetooth|
 |Execution Path |<ol><li>Instructor has opened the app and is at the login screen</li><li>Instructor presses the "Find" button</li><li>A list of available devices are displayed</li><li>The device will connect with the available devices</li><li>A check mark will be displayed next to the devices when they are connected</li><li>A message will be displayed once all the devices are connect successfully</li></ol>|
 |Exception Path |Exception #1|
@@ -49,7 +49,7 @@ US 01.03.01 As a participant/instructor, I am able to select which device interf
 |Use Case Name   |Select Device Interface|
 |--------------------|----------------------------------|
 |Description:   |Choose which interface the device will serve. It can be either a Command, Monitor, or Patient Face.|
-|Participating Actors |Instructor|
+|Participating Actors |Instructor/Participants|
 |Preconditions  | The application has been started.|
 |Execution Path |<ol><li>Instructor will press the button of the role this device will be enacting</li><li>The device will display the corresponding screen</li><li>A message will display that the current role is successfully connected</li></ol>|
 |Exception Path |Exception #1, #3|
@@ -65,7 +65,7 @@ US 01.04.01 As a participant/instructor, I can see which devices interfaces (Com
 |Use Case Name   | Current Nearby Interfaces|
 |--------------------|----------------------------------|
 |Description:   |A list is shown of the different device interfaces. An indicator shows whether a certain interface is currently attended by a nearby connected device, or the current device.|
-|Participating Actors   |Instructor|
+|Participating Actors   |Instructor/Participants|
 |Preconditions  |The application has been started and is on the Login/Main Menu interface. Other devices are nearby and connected with the current device.|
 |Execution Path |<ol><li>One of the other devices selects a device interface</li><li>A check mark indicator appears on the current device under the list of device interfaces for the corresponding device interface selected by the other device</li></ol>|
 |Exception Path ||
