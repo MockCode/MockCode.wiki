@@ -82,10 +82,10 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 
 |Use Case Name  |Adjusting Heart Rate|
 |--------------------|----------------------------------|
-|Description:   |Adjusting the heart-rate displayed on the monitor from the control.|
+|Description:   |Adjusting the heart-rate displayed on the monitor from the command screen.|
 |Participating Actors   |Instructor|
-|Preconditions  |Heart rate is at a current state and rate|
-|Execution Path |<ol><li>App shows the current heart rate and state</li><li>Instructor taps on the heart rate control</li><<li>Instructor enters the desired beats per minute</li><li>Heart rate on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient monitor is displayed</li><li>The new frequency is displayed on the patient's monitor</li></ol>|
+|Preconditions  |Heart rate is set to a current rate, and the application is on the command screen on one device, and the monitor screen on another.|
+|Execution Path |<ol><li>App shows the current heart rate in Beats Per Minute (BPM)</li><li>Instructor changes the heart rate using the associated slider</li><li>Heart rate on instructor device updates to show new value</li><li>The new frequency is displayed on the monitor screen</li></ol>|
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
