@@ -98,10 +98,10 @@ US 02.01.01 As an instructor I want to be able to change simulation parameters: 
 
 |Use Case Name |Adjusting Blood Pressure|
 |--------------------|----------------------------------|
-|Description:   |Adjusting the blood pressure displayed on the monitor from the control.|
+|Description:   |Adjusting the blood pressure displayed on the monitor from the command screen. The application is on the command screen on one device, and the monitor screen on another.|
 |Participating Actors   |Instructor|
-|Preconditions  |Blood pressure is at a current systolic and disystolic pressure|
-|Execution Path |<ol><li>App shows the current blood pressure values</li><li>Instructor taps on the blood pressure</li><li>Instrcutor selects systolic or disystolic pressure to adjust</li><li>Instructor enters the desired pressure</li><li>Blood pressure on instructor device updates to show new value</li><li>A message confirming the success of the change on the patient monitor is displayed</li><li>The new blood pressure is displayed patient's monitor</li></ol>|
+|Preconditions  |Blood pressure is at a current systolic and diastolic pressure.|
+|Execution Path |<ol><li>App shows the current blood pressure values</li><li>Instructor selects the desired blood pressure value using the slider (discrete set)</li><li>Blood pressure on instructor device updates to show new value</li><li>The new blood pressure value is displayed on the monitor screen</li></ol>|
 |Exception Path |Exception #1|
 |Test Description   |TODO|
 |Test Source    |TODO|
