@@ -1,7 +1,7 @@
 ## Meeting 3
 **Date**: February 16, 2018
 <br>**Participants**: Colton Begert, Hugh Craig, Jordan Vogel, Frederic
-Sauve-Hoover, Braedy Kuzma
+Sauve-Hoover, Braedy Kuzma, Noel Corser, Mashrura Tasnim
 <br>**Agenda**:
 * Meet with Dr. Corser
 * Networking library
