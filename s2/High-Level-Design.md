@@ -1,6 +1,6 @@
 React native is a non object oriented language so classes and methods do not translate perfectly. The UML shows the relationship between screens
 
-![UML](https://github.com/MockCode/MockCode/wiki/images/uml.png)
+![UML](https://github.com/MockCode/MockCode/wiki/s2/images/High-Level-Design.png)
 
 MonitorInterface, MasterInterface (CommandInterface), PatientInterface, and LoginInterface are components implemented in React that are user interfaces. They all share common functions as described by inheriting from App.
 The interfaces operate separately from the network controller which handles all data in the app.
