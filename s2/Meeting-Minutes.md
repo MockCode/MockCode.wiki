@@ -15,8 +15,7 @@ Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma
 Framework and technology decisions
 
 
-## [Meeting 3]()
-## Meeting 3
+## [Meeting 3](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-February-16,-2018)
 February 16, 2018
 
 Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma, Noel Corser, Mashrura Tasnim 
