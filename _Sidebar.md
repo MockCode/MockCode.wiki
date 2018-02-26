@@ -18,7 +18,7 @@
     * [Story Board and Mockup](https://github.com/MockCode/MockCode/wiki/Story-Board-and-UI-Mockup)
     * [High Level Design and UML](https://github.com/MockCode/MockCode/wiki/High-Level-Design)
     * [Release Plan](https://github.com/MockCode/MockCode/wiki/Release-Planning)
-    * [Testing](https://github.com/MockCode/MockCode/wiki/Testing.md)
+    * [Testing](https://github.com/MockCode/MockCode/wiki/Testing)
     * [Glossary](https://github.com/MockCode/MockCode/wiki/Glossary)
     * [References](https://github.com/MockCode/MockCode/wiki/References)
     * [Meeting Minutes](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes)
