@@ -8,8 +8,10 @@
 * Braedy Kuzma: Login Interface
 * Jordan Vogel: Patient Interface and Vital Monitor Interface
 
-### Sprint 2 progress
+### Sprint 2 status
 [Completed issues for Sprint 2](https://github.com/MockCode/MockCode/milestone/3?closed=1)
+NB: Gantt chart was created only as a sprint 1 thing, we are relying on our kanban boards and issue tracking to gauge our progress on issues.
+Currently there's a functional front-end UI, with the foundations set to develop the back end effectively. Nearby communication is working in specific use cases.
 
 ### Project Board (Kanban)
 
