@@ -14,7 +14,9 @@
 [Redux Thunk](https://github.com/gaearon/redux-thunk) - Thunk middleware for Redux (used to talk to google nearby API).
 
 [Visual Studio App Center SDK for React Native](https://www.npmjs.com/package/appcenter) - App Center is used for continuous integration, delivery and analytics of iOS and android applications.
+
 [App Center Analytics Module](https://www.npmjs.com/package/appcenter-analytics) - Helps you understand user behaviour.
+
 [App Center Crashes Module](https://www.npmjs.com/package/appcenter-crashes) - App Center Crashes will automatically generate a crash log every time your app crashes.
 ## Licenses
 N/A
