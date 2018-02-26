@@ -13,3 +13,12 @@ January 24, 2018
 Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma
 
 Framework and technology decisions
+
+
+## [Meeting 3]()
+## Meeting 3
+February 16, 2018
+
+Colton Begert, Hugh Craig, Jordan Vogel, Frederic Sauve-Hoover, Braedy Kuzma, Noel Corser, Mashrura Tasnim 
+
+Client meeting and architecture changes
