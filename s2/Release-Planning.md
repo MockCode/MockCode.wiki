@@ -8,6 +8,8 @@
 * Braedy Kuzma: Login Interface
 * Jordan Vogel: Patient Interface and Vital Monitor Interface
 
+### Sprint 2 progress
+[Completed issues for Sprint 2](https://github.com/MockCode/MockCode/milestone/3?closed=1)
 
 ### Project Board (Kanban)
 
