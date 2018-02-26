@@ -8,7 +8,7 @@ View the [interactive](https://pr.to/8CT7VS/) story board for our app.
 ![controller_storyboard](https://github.com/MockCode/MockCode/wiki/s2/images/controller_storyboard.png)
 #### Monitor
 ![monitor_storyboard](https://github.com/MockCode/MockCode/wiki/s2/images/monitor_storyboard.png)
-#### Face
+#### Patient Face
 ![face_storyboard](https://github.com/MockCode/MockCode/wiki/s2/images/face_storyboard.png)
 
 
