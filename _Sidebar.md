@@ -11,7 +11,5 @@
     * [Meeting Minutes](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes)
         * [January 19, 2018](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-January-19,-2018)
         * [January 24, 2018](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-January-24,-2018)
+        * [February 16, 2018](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-February-16,-2018)
 * [Grades](https://github.com/MockCode/MockCode/wiki/Grades)
-
-
-    

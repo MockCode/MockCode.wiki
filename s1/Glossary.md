@@ -1,3 +1,4 @@
+### Application Specific Terms
 #### Command Interface
 One of three functionalities of the entire application. In this view an
 instructor is presented with slider bars to control and change the simulated
@@ -28,8 +29,7 @@ controls in this view; all updates are received remotely from the control
 application.
 
 #### Participant
-The person who affects the simulation through the instructor and observes the
-simulation through the face monitor and vitals monitor.
+The person who observes the simulation through the patient face monitor and vitals monitor.
 
 #### Simulation
 The application's internal modelling of a patients vitals and condition,
@@ -37,26 +37,26 @@ observable through the face monitor and vitals monitor.
 
 ---
 ### Medical Terms
-### Respiratory Rate
-The rate of breathing, measured in number of breaths taken per minute.
-
-### Heart rate
-The frequency of the heart beating, measured in beats per minute.
-
-### O2 Saturation
-The percentage of oxygen in the blood stream, measured in a percentage relative to full saturation or 100%.
-
-### Blood Pressure
-The pressure of the blood within the circulatory system, represented as two numbers systolic/diastolic, and measured in mmHg.
-
-### Systolic/Diastolic Pressure
-Systolic is the maximum pressure during one heart beat, Diastolic is the minimum pressure between two beats
-
 #### Atrial Fibrillation
 An abnormal heart rhythm characterized by rapid and irregular beating of the atria.
 
+#### Blood Pressure
+The pressure of the blood within the circulatory system, represented as two numbers systolic/diastolic, and measured in mmHg.
+
+#### Heart rate
+The frequency of the heart beating, measured in beats per minute.
+
 #### Normal Sinus Rhythm
 The default heart rhythm.
+
+#### O2 Saturation
+The percentage of oxygen in the blood stream, measured in a percentage relative to full saturation or 100%.
+
+#### Respiratory Rate
+The rate of breathing, measured in number of breaths taken per minute.
+
+#### Systolic/Diastolic Pressure
+Systolic is the maximum pressure during one heart beat, Diastolic is the minimum pressure between two beats
 
 #### Ventricular Fibrillation
 When the heart quivers instead of pumping due to disorganized electrical activity in the ventricles. It is a type of cardiac arrhythmia.
