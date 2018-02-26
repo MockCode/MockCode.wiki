@@ -1,0 +1,9 @@
+#### Story Board
+
+View the [interactive](https://pr.to/8CT7VS/) story board for our app. 
+[new interactive story board](https://youtu.be/eZ4NMmiBCbU)
+
+
+#### UI Mockup
+**Open UI Mockup by dragging into new tab in order to view better and zoom-in.**
+![Storyboard](https://github.com/MockCode/MockCode/wiki/images/ui-storyboard.png)
