@@ -5,12 +5,14 @@ View the [interactive](https://pr.to/8CT7VS/) story board for our app.
 
 ### Static storyboard
 #### Controller
-![controller_storyboard](https://github.com/MockCode/MockCode/wiki/images/controller_storyboard.png)
+![controller_storyboard](https://github.com/MockCode/MockCode/wiki/s2/images/controller_storyboard.png)
 #### Monitor
-![monitor_storyboard](https://github.com/MockCode/MockCode/wiki/images/monitor_storyboard.png)
+![monitor_storyboard](https://github.com/MockCode/MockCode/wiki/s2/images/monitor_storyboard.png)
 #### Face
-![face_storyboard](https://github.com/MockCode/MockCode/wiki/images/face_storyboard.png)
+![face_storyboard](https://github.com/MockCode/MockCode/wiki/s2/images/face_storyboard.png)
 
+
+User stories and use cases are described in the following image
 
 ## UI Mockup
 **Open UI Mockup by dragging into new tab in order to view better and zoom-in.**
