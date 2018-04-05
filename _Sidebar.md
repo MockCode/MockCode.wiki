@@ -26,5 +26,5 @@
         * [January 24, 2018](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-January-24,-2018)
         * [February 16, 2018](https://github.com/MockCode/MockCode/wiki/Meeting-Minutes-February-16,-2018)
 * Final Sprint Results
-    * [Use Cases Completed]
+    * [Use Cases End Result](https://github.com/MockCode/MockCode/wiki/Use-Cases-Completed-and-Not-Completed)
 * [Grades](https://github.com/MockCode/MockCode/wiki/Grades)
