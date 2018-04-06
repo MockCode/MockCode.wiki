@@ -1,5 +1,6 @@
 * [Home](https://github.com/MockCode/MockCode/wiki)
 * [README](https://github.com/MockCode/MockCode/blob/master/README.md)
+* [Installation Instructions](https://github.com/MockCode/MockCode/wiki/Installation-Instructions)
 * Sprint 1
     * [User Stories](https://github.com/MockCode/MockCode/wiki/1-User-Stories)
     * [Use Case Description](https://github.com/MockCode/MockCode/wiki/1-Use-Cases)
