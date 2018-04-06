@@ -1,5 +1,5 @@
-iOS:
-1. Download from TestFlight, the latest tag is available there.
+# iOS:
+1. Download from TestFlight, the latest tag is available there. You will be notified when new versions are available.
 
 # Android:
 Note that the instructions here are confirmed working under Linux (Ubuntu). The cross-platform-ness of these tools should ensure that these instructions remain relevant on other OS but unforeseen issues may arise that we cannot control.
