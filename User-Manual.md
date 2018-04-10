@@ -1,10 +1,10 @@
 # User Manual
 
 ## Main Menu
-![main](https://github.com/MockCode/MockCode/wiki/images/manual/main.png)
+![main](https://github.com/MockCode/MockCode/wiki/images/manual/main.PNG)
 
 ## Controller Screen
-![controller](https://github.com/MockCode/MockCode/wiki/images/manual/controller.png) ![CIP](https://github.com/MockCode/MockCode/wiki/images/manual/CIP.png) ![hr_open](https://github.com/MockCode/MockCode/wiki/images/manual/HR_Open.png)
+![controller](https://github.com/MockCode/MockCode/wiki/images/manual/controller.PNG) ![CIP](https://github.com/MockCode/MockCode/wiki/images/manual/CIP.PNG) ![hr_open](https://github.com/MockCode/MockCode/wiki/images/manual/HR_Open.PNG)
 
 This is the screen where you control the monitor and patient face. The sliders adjust monitor numeric values with a toggle to enable/disable the sliders. The waveform selection button reveals 4 buttons to choose which waveform to display.
 
