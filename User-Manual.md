@@ -1,7 +1,7 @@
 # User Manual
 
 ## Main Menu
-![main](https://github.com/MockCode/MockCode/wiki/images/manual/main.PNG)
+<img src="mainhttps://github.com/MockCode/MockCode/wiki/images/manual/main.PNG"/>
 
 ## Controller Screen
 <p float="left">
