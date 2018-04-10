@@ -1,9 +1,7 @@
 # User Manual
 
 ## Main Menu
-<img src="https://github.com/MockCode/MockCode/wiki/images/manual/main.PNG" width="200"/>
-
-The main menu has buttons leading you to each of the menus, as well as a list of nearby connected devices.
+<img src="https://github.com/MockCode/MockCode/wiki/images/manual/main.PNG" width="200"/>The main menu has buttons leading you to each of the menus, as well as a list of nearby connected devices.
 
 ## Controller Screen
 <p>
