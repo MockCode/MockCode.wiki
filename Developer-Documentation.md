@@ -22,6 +22,10 @@ This screen serves as the entry point for the application, and the main menu to 
     * This component serves as the list on the main menu to track nearby devices that are currently running MockCode as well
     * It simply displays the devices passed into it by the _Select Mode Screen_ in a flat list
 ## Controller Screen
+* ### VitalSlider
+    * #### WaveFormCollapsible
+    * #### WaveFormSelector
+* ### FaceButtonList
 
 ## Monitor Screen
 
