@@ -28,5 +28,7 @@ This screen serves as the entry point for the application, and the main menu to 
 * ### FaceButtonList
 
 ## Monitor Screen
+* ### PresetChangerArrow
+* ### MONITOR_PRESETS
 
 ## Patient Face Screen
